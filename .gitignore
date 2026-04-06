@@ -1,7 +1,16 @@
 ﻿# Virtual env
 .venv/
+
+# Folders
 data_raw/
 data_out/
+Archive/
+__pycache__/
+
+# Files
+*.pkl
+*.pyc
+
 # OS junk
 .DS_Store
 Thumbs.db

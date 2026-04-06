@@ -23,7 +23,7 @@ pip install -r requirements.txt
 ## Usage
 
 ```bash
-python ultrasonic_analyzer.py
+python ultrasonic_analyzer_V1.py
 ```
 
 ### Loading Data
@@ -61,3 +61,7 @@ python ultrasonic_analyzer.py
 ## File Format Notes
 
 The MATLAB version used several external functions (`fcn_InitializeData`, `fcn_Plot_Velocity`, `fcn_Plot_Waveform`, `fcn_Edit_Picks_Simple`, `fcn_Remove_P_Point`, `fcn_Remove_S_Point`, `fcn_Data_Depth_Sort`, `sort_nat`). All of this functionality is integrated directly into the Python application.
+
+## Todo
+- Add plot tools to waves so you can zoom and pan the waveforms
+- Add functionality to get back a cursor if its been deleted using a "Remove" button.
